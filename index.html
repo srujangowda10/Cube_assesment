@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GTG Perfumes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <nav class="nav">
+    <h1 class="logo">GTG</h1>
+    <ul class="menu">
+      <li>Home</li>
+      <li>Shop</li>
+      <li>Fragrances</li>
+      <li>About Us</li>
+      <li>Blog</li>
+      <li>Contact</li>
+    </ul>
+    <button class="btn-primary">Shop Now</button>
+  </nav>
+
+  <div class="hero-content">
+    <span class="badge">Awarded the best perfume in the world</span>
+    <h2>Live your best life.</h2>
+
+    <div class="stats">
+      <div><strong>10x</strong><span>power</span></div>
+      <div><strong>9</strong><span>ingredients</span></div>
+      <div><strong>20K+</strong><span>happy customers</span></div>
+    </div>
+
+    <button class="btn-primary">Shop Now</button>
+  </div>
+</header>
+
+<!-- PRODUCT -->
+<section class="product container">
+  <div class="gallery">
+    <div class="gallery-main">
+      <img id="mainImage" src="assets/images/product-main.png">
+      <button class="arrow left" onclick="prevImage()">‹</button>
+      <button class="arrow right" onclick="nextImage()">›</button>
+    </div>
+
+    <div class="dots">
+      <span class="active" onclick="setImage(0)"></span>
+      <span onclick="setImage(1)"></span>
+      <span onclick="setImage(2)"></span>
+      <span onclick="setImage(3)"></span>
+    </div>
+
+    <div class="thumbs">
+      <img src="assets/images/thumb-1.jpg" onclick="setImage(0)">
+      <img src="assets/images/thumb-2.jpg" onclick="setImage(1)">
+      <img src="assets/images/thumb-3.jpg" onclick="setImage(2)">
+      <img src="assets/images/thumb-4.jpg" onclick="setImage(3)">
+    </div>
+  </div>
+
+  <div class="details">
+    <h3>GTG Perfumes</h3>
+    <p class="rating">★★★★★ <span>4.7 (999+ reviews)</span></p>
+
+    <p class="desc">
+      Experience the timeless allure backed by modern artistry, captured in every bottle.
+    </p>
+
+    <div class="box popular">
+      <span class="popular-tag">Most Popular</span>
+
+      <label class="radio">
+        <input type="radio" checked>
+        Single Subscription
+        <strong>$99.99 <del>$146</del></strong>
+      </label>
+
+      <ul class="benefits">
+        <li>✔ 1 Bottle Shipped Monthly</li>
+        <li>✔ Free Sampler Included</li>
+        <li>✔ 50% OFF Shipping</li>
+        <li>✔ Cancel Anytime</li>
+        <li>✔ 28-Day Money Back Guarantee</li>
+      </ul>
+    </div>
+
+    <label class="radio">
+      <input type="radio">
+      Double Subscription
+      <strong>$169.99 <del>$246</del></strong>
+    </label>
+
+    <button class="btn-cart">Add to Cart</button>
+  </div>
+</section>
+
+<!-- COLLECTION -->
+<section class="collection container">
+  <div class="collection-grid">
+    <div class="collection-left">
+      <h2>Our Collection</h2>
+
+      <div class="accordion">
+        <div class="accordion-item active">
+          <button class="accordion-header">
+            Signature Scents <span>−</span>
+          </button>
+          <div class="accordion-body">
+            Discover our curated line of signature perfumes, designed to become your daily companion.
+          </div>
+        </div>
+
+        <div class="accordion-item"><button class="accordion-header">Signature Scents <span>+</span></button></div>
+        <div class="accordion-item"><button class="accordion-header">Signature Scents <span>+</span></button></div>
+        <div class="accordion-item"><button class="accordion-header">Signature Scents <span>+</span></button></div>
+      </div>
+    </div>
+
+    <div class="collection-right">
+      <img src="./assets/images/collection-lifestyle.jpg">
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-bar">
+  <div class="stats-container">
+    <div class="stat"><h3 data-target="84">0%</h3><p>Lorem ipsum dolor sit amet</p></div>
+    <div class="stat"><h3 data-target="78">0%</h3><p>Lorem ipsum dolor sit amet</p></div>
+    <div class="stat"><h3 data-target="89">0%</h3><p>Lorem ipsum dolor sit amet</p></div>
+    <div class="stat"><h3 data-target="90">0%</h3><p>Lorem ipsum dolor sit amet</p></div>
+  </div>
+</section>
+
+<!-- WHY GTG -->
+<section class="comparison container">
+  <h2>Why GTG is the #1 Choice</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Qualities</th>
+        <th class="highlight">GTG</th>
+        <th>Arose</th>
+        <th>Bella</th>
+        <th>Daisies</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Potency Concentration</td><td class="highlight">10x</td><td>1x</td><td>1x</td><td>10x</td></tr>
+      <tr><td>Longevity</td><td class="highlight">✔</td><td>✕</td><td>✕</td><td>✔</td></tr>
+      <tr><td>Sillage</td><td class="highlight">✔</td><td>✕</td><td>✕</td><td>✕</td></tr>
+      <tr><td>Bottle Design Score</td><td class="highlight">9</td><td>5</td><td>6</td><td>2</td></tr>
+      <tr><td>Blend & Harmony</td><td class="highlight">✔</td><td>✕</td><td>✕</td><td>✕</td></tr>
+      <tr><td>Skin Compatibility</td><td class="highlight">✔</td><td>✕</td><td>✕</td><td>✕</td></tr>
+      <tr><td>Scent Profile</td><td class="highlight">✔</td><td>✔</td><td>✕</td><td>✕</td></tr>
+      <tr><td>Price vs Quality</td><td class="highlight">✔</td><td>✔</td><td>✕</td><td>✔</td></tr>
+    </tbody>
+  </table>
+
+  <button class="btn-primary center">Try It Risk-Free</button>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div><h3>GTG</h3><p>Home</p><p>Shop</p><p>Fragrances</p></div>
+    <div><p>About Us</p><p>Blog</p><p>Contact</p></div>
+    <div><p>Facebook</p><p>Instagram</p><p>X</p></div>
+    <div>
+      <p>Join our newsletter</p>
+      <input type="email" placeholder="Enter your email">
+      <button class="btn-primary">Subscribe</button>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

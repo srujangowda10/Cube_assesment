@@ -1,0 +1,306 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  body {
+    background: #fff;
+    color: #0a0a0a;
+  }
+  
+  /* ---------- GLOBAL ---------- */
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  .btn-primary {
+    background: #0a4d2e;
+    color: #fff;
+    padding: 12px 26px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  .center {
+    margin: 40px auto 0;
+    display: block;
+  }
+  
+  /* ---------- HERO ---------- */
+  .hero {
+    background: linear-gradient(to bottom, #d9eef6, #ffffff),
+      url('../assets/images/hero.jpg') center/cover no-repeat;
+    padding-bottom: 80px;
+  }
+  
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 60px;
+  }
+  
+  .menu {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    font-weight: 500;
+  }
+  
+  .hero-content {
+    padding: 80px 60px;
+    max-width: 600px;
+  }
+  
+  .badge {
+    display: inline-block;
+    background: #e8f7ef;
+    color: #0a4d2e;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+  
+  .hero-content h2 {
+    font-size: 56px;
+    margin-bottom: 30px;
+  }
+  
+  .stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+  }
+  
+  .stats div strong {
+    font-size: 32px;
+    display: block;
+  }
+  
+  /* ---------- PRODUCT ---------- */
+  .product {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    padding: 80px 0;
+  }
+  
+  .gallery-main {
+    position: relative;
+    background: #f5f5f5;
+    border-radius: 20px;
+    padding: 40px;
+  }
+  
+  .gallery-main img {
+    width: 100%;
+  }
+  
+  .arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+  }
+  
+  .arrow.left { left: 10px; }
+  .arrow.right { right: 10px; }
+  
+  .dots {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin: 14px 0;
+  }
+  
+  .dots span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ccc;
+    cursor: pointer;
+  }
+  
+  .dots .active {
+    background: #0a4d2e;
+  }
+  
+  .thumbs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+  
+  .thumbs img {
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  
+  .details h3 {
+    font-size: 32px;
+    margin-bottom: 8px;
+  }
+  
+  .rating {
+    color: #0a4d2e;
+    margin-bottom: 20px;
+  }
+  
+  .desc {
+    margin-bottom: 20px;
+    color: #555;
+  }
+  
+  .box {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+  }
+  
+  .popular {
+    border: 2px solid #0a4d2e;
+  }
+  
+  .popular-tag {
+    background: #0a4d2e;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 999px;
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+  
+  .radio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  
+  .benefits li {
+    list-style: none;
+    margin-bottom: 6px;
+  }
+  
+  .btn-cart {
+    width: 100%;
+    padding: 14px;
+    background: #0a4d2e;
+    color: white;
+    border: none;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 600;
+  }
+  
+  /* ---------- COLLECTION ---------- */
+  .collection {
+    padding: 80px 0;
+  }
+  
+  .collection-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  
+  .accordion-item {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    padding: 18px;
+  }
+  
+  .accordion-header {
+    background: none;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+  }
+  
+  .accordion-body {
+    margin-top: 10px;
+    color: #555;
+  }
+  
+  .collection-right img {
+    width: 100%;
+    border-radius: 20px;
+  }
+  
+  /* ---------- STATS BAR ---------- */
+  .stats-bar {
+    background: #063a24;
+    color: white;
+    padding: 60px 0;
+  }
+  
+  .stats-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+  }
+  
+  /* ---------- COMPARISON ---------- */
+  .comparison {
+    padding: 80px 0;
+    text-align: center;
+  }
+  
+  .comparison table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 40px;
+  }
+  
+  .comparison th,
+  .comparison td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .highlight {
+    background: #e8f7ef;
+    font-weight: 600;
+  }
+  
+  /* ---------- FOOTER ---------- */
+  .footer {
+    background: #063a24;
+    color: white;
+    padding: 60px 0;
+  }
+  
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+  }
+  
+  .footer input {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  
